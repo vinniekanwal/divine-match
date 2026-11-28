@@ -81,6 +81,7 @@ nav a {
   display: inline-flex;
   align-items: center;
   min-height: 44px;
+  white-space: nowrap;
   text-decoration: none;
   font-size: .95rem;
   font-weight: 500;
@@ -195,6 +196,17 @@ nav a:hover { color: var(--wine); text-decoration: underline; text-underline-off
 }
 .steps li { border-top: 1px solid #b79970; padding-top: 1.1rem; }
 .steps p { margin-top: .75rem; }
+.pricing { padding-block: clamp(3.5rem, 6vw, 6rem); }
+.pricing h2 { margin-top: .85rem; }
+.pricing-options {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(2rem, 5vw, 5rem);
+  margin-top: 2.5rem;
+}
+.pricing-options article { border-top: 1px solid var(--line); padding-top: 1.5rem; }
+.price { margin-block: 1rem .75rem; color: var(--wine); font-family: var(--serif); font-size: 3.5rem; line-height: 1.1; }
+.price span { display: inline-block; color: var(--ink); font-family: var(--sans); font-size: 1rem; }
 .closing { color: #fcf5e9; background: #561c30; }
 .closing-inner {
   display: flex;
@@ -227,7 +239,7 @@ nav a:hover { color: var(--wine); text-decoration: underline; text-underline-off
   .hero-image img { object-fit: cover; object-position: center bottom; }
   .hero-image::after { background: linear-gradient(#fcf8f11a, #fcf8f133 65%, transparent); }
   .wrap, .masthead-inner { width: 89%; }
-  .masthead-inner { min-height: 68px; }
+  .masthead-inner { min-height: 68px; flex-direction: column; gap: .25rem; padding-block: .75rem; }
   .brand { font-size: 1.75rem; gap: .4rem; }
   .brand img { height: 2.3rem; }
   nav { gap: .9rem; }
@@ -239,6 +251,7 @@ nav a:hover { color: var(--wine); text-decoration: underline; text-underline-off
   .story { grid-template-columns: 1fr; gap: 2rem; padding-block: 3.4rem; }
   .story-photo { max-width: 35rem; }
   .story-photo img { aspect-ratio: 1.6; }
+  .pricing-options { grid-template-columns: 1fr; }
   .steps { grid-template-columns: 1fr; gap: 1.55rem; margin-top: 1.7rem; }
   .closing-inner { flex-direction: column; align-items: flex-start; gap: 1.5rem; }
   .closing .application { text-align: left; }
@@ -254,5 +267,5 @@ nav a:hover { color: var(--wine); text-decoration: underline; text-underline-off
 
 @media (max-width: 360px) {
   .masthead-inner { flex-direction: column; gap: .25rem; padding-block: .75rem; }
-  nav { justify-content: center; gap: 1.5rem; }
+  nav { justify-content: center; gap: .8rem; }
 }
