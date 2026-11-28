@@ -1,28 +1,6 @@
-<!doctype html>
-<html lang="{{ site.lang }}">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="theme-color" content="#fcf8f1">
-    <title>{{ site.title }} | Concierge Matchmaking</title>
-    <meta name="description" content="{{ site.description | escape }}">
-    <link rel="icon" type="image/png" href="{{ '/assets/images/emblem.png' | relative_url }}">
-    <link rel="preload" href="{{ '/assets/fonts/cormorant-roman.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
-    <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
-  </head>
-  <body id="top">
-    <a class="skip-link" href="#main">Skip to content</a>
-    <header class="masthead">
-      <div class="masthead-inner">
-        {% include brand.html %}
-        <nav aria-label="Main navigation">
-          <a href="#story">Our story</a>
-          <a href="#approach">Our approach</a>
-          <a href="#pricing">Pricing &amp; fees</a>
-        </nav>
-      </div>
-    </header>
-    <main id="main">
+---
+layout: default
+---
       <section class="hero" aria-labelledby="hero-title">
         <picture class="hero-image" aria-hidden="true">
           <source media="(max-width: 720px)" srcset="{{ '/assets/images/invitation-portrait-mobile.jpg' | relative_url }}">
@@ -65,23 +43,6 @@
         </div>
       </section>
 
-      <section id="pricing" class="pricing wrap" aria-labelledby="pricing-title">
-        <p class="eyebrow ruled">Pricing &amp; fees</p>
-        <h2 id="pricing-title">Simple, transparent pricing.</h2>
-        <div class="pricing-options">
-          <article>
-            <h3>Personal introductions</h3>
-            <p class="price">$50 <span>per introduction</span></p>
-            <p>A flat fee for each introduction.</p>
-          </article>
-          <article>
-            <h3>Background check</h3>
-            <p class="price">$55 <span>one-time fee</span></p>
-            <p>A one-time background check through Checkr. Applicants work directly with Checkr; the link is provided once the contract is signed.</p>
-          </article>
-        </div>
-      </section>
-
       <section class="closing" aria-labelledby="apply-title">
         <div class="wrap closing-inner">
           <div>
@@ -91,16 +52,3 @@
           {% include application.html note_id="closing-form-note" %}
         </div>
       </section>
-    </main>
-    <footer class="footer wrap">
-      {% include brand.html %}
-      <small>&copy; {{ site.time | date: '%Y' }} {{ site.title }}<br>Owned by Vinnie and Sandhya<br>Contact us: <a href="mailto:divinematch0914@gmail.com">divinematch0914@gmail.com</a></small>
-      <p class="footer-disclaimer"><a href="{{ '/assets/divine-match-vision.pdf' | relative_url }}">Divine Match vision (PDF)</a></p>
-      <p class="footer-disclaimer">The Checkr background check link will be provided once the contract with the applicant is signed. Applicants work directly with Checkr to complete their background checks.</p>
-      <p class="footer-disclaimer">
-        Divine Match facilitates introductions and cannot guarantee profile accuracy, a match, or marriage. Please verify details independently. You are responsible for what you share, your interactions, and your decisions.
-        <a href="{{ '/assets/divine-match-disclaimer.pdf' | relative_url }}" download>Download the full disclaimer (PDF)</a>
-      </p>
-    </footer>
-  </body>
-</html>

@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fcf8f1">
+    <title>{% if page.title %}{{ page.title | escape }} | {{ site.title }}{% else %}{{ site.title }} | Concierge Matchmaking{% endif %}</title>
+    <meta name="description" content="{{ page.description | default: site.description | escape }}">
+    <link rel="icon" type="image/png" href="{{ '/assets/images/emblem.png' | relative_url }}">
+    <link rel="preload" href="{{ '/assets/fonts/cormorant-roman.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="{{ '/assets/site.css' | relative_url }}">
+  </head>
+  <body id="top">
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="masthead">
+      <div class="masthead-inner">
+        {% include brand.html %}
+        <nav aria-label="Main navigation">
+          <a href="{{ '/' | relative_url }}#story">Our story</a>
+          <a href="{{ '/' | relative_url }}#approach">Our approach</a>
+          <a href="{{ '/pricing/' | relative_url }}"{% if page.url == '/pricing/' %} aria-current="page"{% endif %}>Pricing &amp; fees</a>
+        </nav>
+      </div>
+    </header>
+    <main id="main">
+{{ content }}
+    </main>
+    <footer class="footer wrap">
+      {% include brand.html %}
+      <small>&copy; {{ site.time | date: '%Y' }} {{ site.title }}<br>Owned by Vinnie and Sandhya<br>Contact us: <a href="mailto:divinematch0914@gmail.com">divinematch0914@gmail.com</a></small>
+      <p class="footer-disclaimer"><a href="{{ '/assets/divine-match-vision.pdf' | relative_url }}">Divine Match vision (PDF)</a></p>
+      <p class="footer-disclaimer">The Checkr background check link will be provided once the contract with the applicant is signed. Applicants work directly with Checkr to complete their background checks.</p>
+      <p class="footer-disclaimer">
+        Divine Match facilitates introductions and cannot guarantee profile accuracy, a match, or marriage. Please verify details independently. You are responsible for what you share, your interactions, and your decisions.
+        <a href="{{ '/assets/divine-match-disclaimer.pdf' | relative_url }}" download>Download the full disclaimer (PDF)</a>
+      </p>
+    </footer>
+  </body>
+</html>
