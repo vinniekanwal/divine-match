@@ -12,6 +12,13 @@ approach:
     text: We personally review each application. We consider shared values, career ambitions, family expectations, and everyday life, then suggest one potential introduction at a time.
   - title: You both choose
     text: We share contact details only when both people agree to meet. From there, the conversation is yours to take at your own pace.
+founder_call: |
+  At Divine Match, we believe meaningful connections begin with trust and authenticity. We request a brief video call with one of our founders to:
+
+  - Better understand your personality, preferences, expectations, and relationship goals.
+  - Verify your identity and help maintain a safe, genuine, and trustworthy matchmaking community.
+
+  This personal interaction allows us to provide a more thoughtful and personalized matchmaking experience.
 invitation_heading: Tell us your story.
 invitation_text: What would you like someone to understand about you? Share a little about yourself and the life you hope to build together.
 ---

@@ -196,6 +196,9 @@ nav a[aria-current="page"], nav a:hover { color: var(--wine); text-decoration: u
 }
 .steps li { border-top: 1px solid #b79970; padding-top: 1.1rem; }
 .steps p { margin-top: .75rem; }
+.founder-call { max-width: 76ch; margin-top: 2.5rem; }
+.founder-call ul { margin-block: 1rem; padding-left: 1.4rem; }
+.founder-call li + li { margin-top: .5rem; }
 .pricing { padding-block: clamp(3.5rem, 6vw, 6rem); }
 .pricing h1 { margin-top: .85rem; font-size: clamp(2.75rem, 5.1vw, 4.75rem); line-height: 1.02; letter-spacing: -.04em; }
 .pricing-options {
