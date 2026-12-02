@@ -18,6 +18,7 @@
         <nav aria-label="Main navigation">
           <a href="{{ '/' | relative_url }}#story">Our story</a>
           <a href="{{ '/' | relative_url }}#approach">Our approach</a>
+          <a href="{{ '/how-it-works/' | relative_url }}"{% if page.url == '/how-it-works/' %} aria-current="page"{% endif %}>How does it work</a>
           <a href="{{ '/pricing/' | relative_url }}"{% if page.url == '/pricing/' %} aria-current="page"{% endif %}>Pricing &amp; fees</a>
         </nav>
       </div>

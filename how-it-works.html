@@ -1,0 +1,35 @@
+---
+layout: default
+title: How does it work
+description: Learn how Divine Match gets to know you through a founder video call and makes thoughtful, personal introductions.
+permalink: /how-it-works/
+---
+{% assign home = site.pages | where: 'path', 'index.md' | first %}
+      <section class="approach how-it-works" aria-labelledby="how-it-works-title">
+        <div class="wrap">
+          <p class="eyebrow ruled">How does it work</p>
+          <h1 id="how-it-works-title">{{ home.approach_heading }}</h1>
+          <ol class="steps" role="list">
+            {% for step in home.approach %}
+            <li>
+              <h3>{{ step.title }}</h3>
+              <p>{{ step.text }}</p>
+            </li>
+            {% endfor %}
+          </ol>
+          <div class="founder-call prose">
+            <h2>A personal conversation with a founder</h2>
+            {{ home.founder_call | markdownify }}
+          </div>
+        </div>
+      </section>
+
+      <section class="closing" aria-labelledby="apply-title">
+        <div class="wrap closing-inner">
+          <div>
+            <h2 id="apply-title">{{ home.invitation_heading }}</h2>
+            <p>{{ home.invitation_text }}</p>
+          </div>
+          {% include application.html note_id="how-it-works-form-note" %}
+        </div>
+      </section>

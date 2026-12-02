@@ -76,7 +76,7 @@ a:focus-visible { outline: 3px solid currentColor; outline-offset: 5px; }
   white-space: nowrap;
 }
 .brand img { width: auto; height: 3rem; mix-blend-mode: multiply; }
-nav { display: flex; gap: clamp(1rem, 3.5vw, 3.25rem); align-items: center; }
+nav { display: flex; flex-wrap: wrap; justify-content: center; gap: clamp(1rem, 3.5vw, 3.25rem); align-items: center; }
 nav a {
   display: inline-flex;
   align-items: center;
@@ -201,6 +201,8 @@ nav a[aria-current="page"], nav a:hover { color: var(--wine); text-decoration: u
 .founder-call li + li { margin-top: .5rem; }
 .pricing { padding-block: clamp(3.5rem, 6vw, 6rem); }
 .pricing h1 { margin-top: .85rem; font-size: clamp(2.75rem, 5.1vw, 4.75rem); line-height: 1.02; letter-spacing: -.04em; }
+.how-it-works h1 { margin-top: .85rem; font-size: clamp(2.75rem, 5.1vw, 4.75rem); line-height: 1.02; letter-spacing: -.04em; }
+.how-it-works .founder-call h2 { margin-bottom: 1rem; }
 .pricing-options {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
