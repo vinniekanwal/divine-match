@@ -202,7 +202,12 @@ nav a[aria-current="page"], nav a:hover { color: var(--wine); text-decoration: u
 .pricing { padding-block: clamp(3.5rem, 6vw, 6rem); }
 .pricing h1 { margin-top: .85rem; font-size: clamp(2.75rem, 5.1vw, 4.75rem); line-height: 1.02; letter-spacing: -.04em; }
 .how-it-works h1 { margin-top: .85rem; font-size: clamp(2.75rem, 5.1vw, 4.75rem); line-height: 1.02; letter-spacing: -.04em; }
-.how-it-works .founder-call h2 { margin-bottom: 1rem; }
+.process-steps { max-width: 76ch; margin: 2.3rem 0 0; padding: 0; list-style: none; }
+.process-steps > li { border-top: 1px solid #b79970; padding-top: 1.5rem; }
+.process-steps > li + li { margin-top: 2rem; }
+.process-steps h2 { margin: 0 0 1rem; }
+.process-steps ul { margin: 1rem 0 0; padding-left: 1.4rem; }
+.process-steps ul li + li { margin-top: .5rem; }
 .pricing-options {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

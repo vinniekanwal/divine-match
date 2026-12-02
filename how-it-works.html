@@ -1,7 +1,7 @@
 ---
 layout: default
 title: How does it work
-description: Learn how Divine Match gets to know you through a founder video call and makes thoughtful, personal introductions.
+description: Fill out the intake form, meet a Divine Match founder by video call, sign the disclaimer once we have a match, and complete the background check and fee payment.
 permalink: /how-it-works/
 ---
 {% assign home = site.pages | where: 'path', 'index.md' | first %}
@@ -9,18 +9,28 @@ permalink: /how-it-works/
         <div class="wrap">
           <p class="eyebrow ruled">How does it work</p>
           <h1 id="how-it-works-title">{{ home.approach_heading }}</h1>
-          <ol class="steps" role="list">
-            {% for step in home.approach %}
+          <ol class="process-steps" role="list">
             <li>
-              <h3>{{ step.title }}</h3>
-              <p>{{ step.text }}</p>
+              <h2>Step 1: Fill out the intake form</h2>
+              <p><a href="{{ site.application_url | escape }}">Fill out the intake form</a> to tell us about yourself.</p>
             </li>
-            {% endfor %}
+            <li>
+              <h2>Step 2: A video call with a founder</h2>
+              <p>At Divine Match, we believe meaningful connections begin with trust and authenticity. We request a brief video call with one of our founders to:</p>
+              <ul>
+                <li>Better understand your personality, preferences, expectations, and relationship goals.</li>
+                <li>Verify your identity and help maintain a safe, genuine, and trustworthy matchmaking community.</li>
+              </ul>
+            </li>
+            <li>
+              <h2>Step 3: Sign and date the disclaimer</h2>
+              <p>Once we have a match, sign and date the <a href="{{ '/assets/divine-match-disclaimer.pdf' | relative_url }}">disclaimer document</a>.</p>
+            </li>
+            <li>
+              <h2>Step 4: Complete the background check and pay fees</h2>
+              <p>Complete the mandatory background check through Checkr. We will provide the Checkr link once the contract is signed, and collect the applicable fees. See <a href="{{ '/pricing/' | relative_url }}">pricing &amp; fees</a> for details.</p>
+            </li>
           </ol>
-          <div class="founder-call prose">
-            <h2>A personal conversation with a founder</h2>
-            {{ home.founder_call | markdownify }}
-          </div>
         </div>
       </section>
 

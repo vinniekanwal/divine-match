@@ -18,7 +18,7 @@ Open [the local preview](http://127.0.0.1:4000). Jekyll rebuilds the page when i
 - The homepage copy and the founders’ story live in `index.md`.
 - The shared `application_url` in `_config.yml` points both application buttons to the applicant view of the Google Form. Google Forms handles sign-in and sends responses to the existing linked spreadsheet.
 - Pricing and fees live on their own page in `pricing.html`, available at `/pricing/`.
-- The “How does it work” tab opens `how-it-works.html` at `/how-it-works/`, using the introduction steps and founder video call copy from `index.md`.
+- The “How does it work” tab opens `how-it-works.html` at `/how-it-works/`, with the intake form, founder video call, disclaimer signing, background check, and fee payment steps.
 - The shared header and footer live in `_layouts/default.html`; the homepage layout is in `_layouts/invitation.html`. The styles, locally hosted fonts, and images are in `assets/`.
 - The original vision PDF is a local reference and is excluded from both Git and the website.
 
