@@ -4,11 +4,9 @@ title: How does it work
 description: Fill out the intake form, meet a Divine Match founder by video call, sign the disclaimer once we have a match, and complete the background check and fee payment.
 permalink: /how-it-works/
 ---
-{% assign home = site.pages | where: 'path', 'index.md' | first %}
       <section class="approach how-it-works" aria-labelledby="how-it-works-title">
         <div class="wrap">
-          <p class="eyebrow ruled">How does it work</p>
-          <h1 id="how-it-works-title">{{ home.approach_heading }}</h1>
+          <h1 id="how-it-works-title">How does it work</h1>
           <ol class="process-steps" role="list">
             <li>
               <h2>Step 1: Fill out the intake form</h2>
@@ -31,15 +29,5 @@ permalink: /how-it-works/
               <p>Complete the mandatory background check through Checkr. We will provide the Checkr link once the contract is signed, and collect the applicable fees. See <a href="{{ '/pricing/' | relative_url }}">pricing &amp; fees</a> for details.</p>
             </li>
           </ol>
-        </div>
-      </section>
-
-      <section class="closing" aria-labelledby="apply-title">
-        <div class="wrap closing-inner">
-          <div>
-            <h2 id="apply-title">{{ home.invitation_heading }}</h2>
-            <p>{{ home.invitation_text }}</p>
-          </div>
-          {% include application.html note_id="how-it-works-form-note" %}
         </div>
       </section>
